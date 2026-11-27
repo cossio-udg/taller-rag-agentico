@@ -1,3 +1,6 @@
+# Note
+This repository accompanies the paper **Agentic Retrieval-Augmented Generation for Software Process Improvement** (CIMPS 2026). The workshop notebook and manual are written in Spanish for a Spanish-speaking audience; the code and example project are language-independent.
+
 # Introducción al RAG Agéntico aplicado a la Ingeniería de Software
 
 Taller introductorio y **100 % sin programar**: construyes un asistente que responde
